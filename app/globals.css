@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Walter+Turncoat&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap');
+@import "tailwindcss";
+/* 日本語文字だけにSVGギザギザを適用 */
+
+
+:root {
+  --background: #d3c3a9;
+  --foreground: #534947;
+}
+/* globals.css に置く（CSS Module じゃないファイル） */
+html, body {
+  cursor: url("/images/small.png") 4 4, auto !important;
+  textarea,
+  input[type="text"],
+  input[type="search"],
+  input[type="email"],
+  [contenteditable="true"],
+  .pen-area,
+.note p,
+.handdrawn {
+  cursor: url("/images/pen.png") 4 20, text !important;}
+  button:hover,
+[role="button"]:hover,
+a:hover,
+.clickable:hover,
+.btn:hover {
+  cursor: url("/images/finger.png") 8 2, pointer !important;
+}
+
+  background-color: #d3c3a9;
+  background-image: url("/images/coffe.png");
+  background-position: center 80%;  
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #534947;
+  font-family: 'Walter Turncoat', 'Zen Maru Gothic',  sans-serif;
+  text-align: center;
+}
+
+
+.handdrawn {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: #3a332d;
+  text-shadow:
+    0.6px 0.6px 0 #534947,
+    -0.6px -0.6px 0 #535353,
+    0.3px -0.3px 0 #535353;
+  filter: contrast(110%) brightness(98%);
+}
+
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #534947;
+    --foreground: #d3c3a9;
+  }
+}
+
+
+.titledayo{
+  font-weight: bold;
+  font-size: 2.5rem;
+  color: #64462d;
+  text-shadow:
+  2px 0 #FDFFF4,
+  -2px 0 #FDFFF4,
+  0 2px #FDFFF4,
+  0 -2px #FDFFF4,
+  2px 2px #FDFFF4,
+  -2px -2px #FDFFF4,
+  -2px 2px #FDFFF4,
+  2px -2px #FDFFF4;
+} 
+textarea {
+  width: 80%;
+  height: 100px;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #FDFFF4;
+  border-radius: 10px;
+  border: 0px solid; 
+}
+button {
+  background-color: #B8766A;
+  color: #FDFFF4;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+button:hover {
+  background-color: #ac695d;
+}
+
+.track-item {
+  margin: 15px auto;
+  padding: 10px;
+  width: 320px;
+  background-color: #FDFFF4;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(255, 28, 28, 0.1);
+}
+
+.arubamu{
+  margin: 0px 90px;
+}
+
+.note {
+  margin: 15px auto;
+  width: 80%;
+  background-color: #FDFFF4; 
+  padding: 20px;
+  border: 1px solid #FDFFF4;
+  border-radius: 10px;
+
+  background-image: linear-gradient(#53494725 1px, transparent 1px);
+  background-size: 100% 1em; /* 100%は横幅、2emは線の間隔 */
+  line-height: 1em; /* 文字の行の高さを線の間隔を調整 */
+  background-position-y: 1em;
+
+
+}
+
+.note p {
+  margin: 0; /* pタグのデフォルトマージンをリセット */
+  padding: 0;
+}
+
+.backbtn {
+  background:#5D432C;
+  color:#FDFFF4;
+  border:none;
+  border-radius:20px;
+  padding:8px 16px;
+  cursor:pointer;
+  margin:10px;
+  height: 50px;
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+.backbtn:hover { background:#534947; }
+
